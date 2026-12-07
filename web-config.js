@@ -1,2 +1,2 @@
 /* адрес бэкенда; обновляется автоматически при смене туннеля */
-window.DSH_BACKEND = "https://nations-hardware-diversity-vacation.trycloudflare.com";
+window.DSH_BACKEND = "https://leaves-held-description-have.trycloudflare.com";
