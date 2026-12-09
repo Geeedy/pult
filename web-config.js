@@ -1,2 +1,2 @@
 /* адрес бэкенда; обновляется автоматически при смене туннеля */
-window.DSH_BACKEND = "https://dsl-testimonials-casio-separate.trycloudflare.com";
+window.DSH_BACKEND = "https://related-verification-social-people.trycloudflare.com";
